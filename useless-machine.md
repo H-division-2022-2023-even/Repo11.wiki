@@ -1,5 +1,6 @@
-# Rakshita Patil 
-## roll no 810
+Rakshita Patil 
+
+Roll no-810
 |Sl.no| Components or parts used  | Mechanism/working principle identified |         Links          |
 |------|---------------------------|----------------------------------------|-------------------------|
 | 1.  | Arduino | Arduino is an open-source hardware and software company, project, and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices. |  https://www.youtube.com/watch?v=G2LPFeRZkuo                         |
