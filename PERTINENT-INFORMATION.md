@@ -1,5 +1,6 @@
 # USELESS DEVICES
 A useless machine or useless box is a device which has a function but its direct purpose is deliberately *unknown*. Here is a basic [useless box](https://www.youtube.com/watch?v=7AZvjG5SpYc).Fun Fact! A normal useless box goes for around **3.5k** on [Amazon.](https://www.amazon.in/Calary-Useless-Itself-Machine-Assembled/dp/B077C8VZZS)
+
 https://m.media-amazon.com/images/I/71XrsMLnjxL._SL1500_.jpg
 
 
