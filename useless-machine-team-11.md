@@ -1,4 +1,4 @@
-  ### Dhanya rao  rollno : 869
+  ### Useless Machine
  |sl.no| components or parts used  | mechanism/working principle identified |         Links          |
 |------|---------------------------|----------------------------------------|-------------------------|
 | 1.  | Servo motor  | servo motors works on PWM (pulse width modulation),means its angle of rotation is controlled by the duration of applied pulse to its controlled PIN |  https://youtu.be/4gGtBTHyiNc                          |
