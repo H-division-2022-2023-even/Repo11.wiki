@@ -2,8 +2,8 @@
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-Sl. No. | Part Name / drawing | Name of the material | Specification | Qty | Fabrication process if needed | on the self
--- | -- | -- | -- | -- | -- | --
+Sl. No. | Part Name / drawing | Name of the material | Specification | Qty | Fabrication process if needed | on the self  |
+-- | -- | -- | -- | -- | -- | ------|
 1 | entertainting box | form sheet | of dimension200mm*300mm | 4 | laser cutting | 3d model
 2 | cuboidal holders | acrylic sheets | of dimension 50mm*60mm*70mm | 2 | laser cutting | 3d model
 3 | box protector | form sheets | 105mm*99.52mm | 1 | laser cutting | 3d model
