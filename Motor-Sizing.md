@@ -1,0 +1,21 @@
+Volume = length x width x height.
+=(2.5*5.5*0.1)+(0.4*0.1*5.5)*2+(2.5*0.1*0.4)*2
+=1.375+0.44+0.2
+=2.015 cm3
+
+Mass =density x volume
+(Aluminium Density-  2.7 g/cm³)
+=2.70*2.015
+=5.44g
+
+Total mass=100+5.44
+                    =105.44g
+
+Force=mass*acceleration
+          =105.44 * 9.81
+          =1033.316  g-cm/s2
+
+
+Torque=Force * perpendicular distance
+          =1033.316 *7/1000
+             =7.233 kg-cm
