@@ -9,7 +9,7 @@
 ## CALCULATION.
 
 Total=total current for mg995+current for arduino.
-                  =4*880mA+100*2
+                  =4 x 880mA+100 x 2
                   =3720mA
                   =3.7A
 
