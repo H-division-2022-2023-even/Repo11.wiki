@@ -19,3 +19,6 @@ Force=mass*acceleration
 Torque=Force * perpendicular distance/g
           =1033.316 *7/(1000*9.81)
              =0.737 kg-cm
+Factor of safety-1.5
+Torque=0.737*1.5
+       =1.105kg-cm
