@@ -1,9 +1,9 @@
-hey
+
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
-1 | Entertainting box | Foam sheet | Dimension - 240mm*105mm*101.5 mm                                                                                                                                         Front & back side- 240 mm x105 mmRight & Left -105mm x 101.5mmTop 100 mm x 235 mm (Acrylic sheet)                                                                                                                                                                Bottom -100 mm x 235 mmProtector top 240 mmx105 mmProtector back 240 mm x95.5 mm | 1 | laser cutting | 3d model|
+1 | Entertainting box | Foam sheet | Dimension - 240mm*105mm*101.5 mm                                                                                                                                         Front & back side- 240mmx105mm Right & Left -105mmx101.5mmTop 100mmx235mm (Acrylic sheet)                                                                                                                                                                Bottom -100mmx235mm Protector top 240mmx105mmProtector back 240mmx95.5mm | 1 | laser cutting | 3d model|
 -- | -- | -- | -- | -- | -- | -------|
 2 | Cuboidal holders( servo stand) | Acrylic sheets | Dimension 50mm*60mm*70mm | 2 | laser cutting | 3d model|
 3 | Object holder(aluminium channels) | Metal | 50mm*25mm | 2 |   | off the self|
