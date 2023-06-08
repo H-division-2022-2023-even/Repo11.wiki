@@ -4,7 +4,7 @@
 
 
 
-Volume of the object holder = length x width x height.
+**Volume** of the object holder = length x width x height.
 
 =volume of 1 + volume of 2 + volume of 3
 
@@ -14,7 +14,7 @@ Volume of the object holder = length x width x height.
 
 =2.015 cm3
 
-Mass =density x volume
+**Mass =density x volume**
 
 (Aluminium Density-  2.7 g/cm³)
 
@@ -26,14 +26,14 @@ Total mass=100+5.44
                   
   =105.44g
 
-Force=mass X acceleration
+**Force=mass X acceleration**
          
  =105.44 * 9.81
 
           =1033.316  g-cm/s2
 
 
-Torque=Force * perpendicular distance/g
+**Torque=Force * perpendicular distance/g**
 
           =1033.316 *7/(1000*9.81)
 
