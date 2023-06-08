@@ -19,4 +19,4 @@ therefore, current required=1.5*1.5=2.25A
 voltage remains same=7.2v.
 
 therefore,the adaptor used should contain 7.2v and 2.25A.
-Adaptor to be used is 12V 3A
+Adaptor to be used is 12V 2A(Quantity-2)
