@@ -1,4 +1,9 @@
-Volume = length x width x height.
+
+![Screenshot 2023-06-08 101107](https://github.com/H-division-2022-2023-even/Repo11/assets/130965082/fd1a3111-9bfa-4c04-8a4d-454ed3620917)
+
+
+
+Volume of the object holder = length x width x height.
 =(2.5*5.5*0.1)+(0.4*0.1*5.5)*2+(2.5*0.1*0.4)*2
 =1.375+0.44+0.2
 =2.015 cm3
