@@ -4,7 +4,9 @@
 
 
 
-**Volume** of the object holder = length x width x height.
+**Volume** of the object holder = 
+
+**(Volume = length x width x height.)**
 
 =volume of 1 + volume of 2 + volume of 3
 
