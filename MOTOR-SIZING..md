@@ -1,10 +1,12 @@
 
-![Screenshot 2023-06-08 101107](https://github.com/H-division-2022-2023-even/Repo11/assets/130965082/fd1a3111-9bfa-4c04-8a4d-454ed3620917)
+![sale](https://github.com/H-division-2022-2023-even/Repo11/assets/130983694/7f95ef4e-9724-42c4-b6a0-16b769babf07)
+
 
 
 
 Volume of the object holder = length x width x height.
-=(2.5*5.5*0.1)+(0.4*0.1*5.5)*2+(2.5*0.1*0.4)*2
+=volume of 1 + volume of 2 + volume of 3
+=(2.5 x 5.5 x 0.1)+(0.4 x 0.1 x 5.5)* 2+(2.5 x 0.1 x 0.4)*2
 =1.375+0.44+0.2
 =2.015 cm3
 
@@ -24,6 +26,6 @@ Force=mass*acceleration
 Torque=Force * perpendicular distance/g
           =1033.316 *7/(1000*9.81)
              =0.737 kg-cm
-Factor of safety-1.5
+Factor of safety=1.5
 Torque=0.737*1.5
        =1.105kg-cm
