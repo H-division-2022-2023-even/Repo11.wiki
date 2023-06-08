@@ -17,5 +17,5 @@ Force=mass*acceleration
 
 
 Torque=Force * perpendicular distance/g
-          =1033.316 *7/1000/9.81
+          =1033.316 *7/(1000*9.81)
              =0.737 kg-cm
